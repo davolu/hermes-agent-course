@@ -1,4 +1,4 @@
-# Hermes Agent Full Course for Beginners: companion files
+# Hermes Agent Tutorial for Beginners: companion files
 
 Everything you need to follow along with the video. All demo data is made up.
 
